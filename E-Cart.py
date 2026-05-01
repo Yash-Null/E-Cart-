@@ -18,5 +18,8 @@ while True:
         rev = input('Do want to remove ::')
         cart.remove(rev)
         print('Item Removed')
-    elif u == 4 :
-        print('Exit the Menu ')
+    elif u == 4:
+            print("GoodBye!!")
+            break
+    else:
+        print("Wrong Choice")
